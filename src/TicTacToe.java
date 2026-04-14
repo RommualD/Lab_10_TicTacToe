@@ -6,8 +6,14 @@ public class TicTacToe
     private static final int ROWS = 3;
     private static final int COLS = 3;
     private static String[][] board = new String[ROWS][COLS];
-    public static int getRangedInt()
-    public static boolean getYNConfirm()
+
+    public static int getRangedInt() {
+        return 0;
+    }
+
+    public static boolean getYNConfirm() {
+        return false;
+    }
 
 
     public static void main(String[] args)
